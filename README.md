@@ -143,7 +143,7 @@ Evolve/
 
 This project was developed collaboratively by a team of three members.
 
-- **Hout Channmonyroth (Roth)** – Lead Developer. Handled the majority of the application implementation, integrated team members' code, managed project hosting, and led the development of the Profile and AI Chat features.
+- **Hout Channmonyroth (kaazumiip)** – Lead Developer. Handled the majority of the application implementation, integrated team members' code, managed project hosting, and led the development of the Profile and AI Chat features.
 
 - **Kanytha San Kanytha** – Contributed to the development of the Insights page, assisted with Profile and AI Chat functionality, and took a major role in preparing project documentation.
 
