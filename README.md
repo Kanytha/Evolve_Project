@@ -139,6 +139,22 @@ Evolve/
     │   └── main.dart         # Flutter application entry point
     └── pubspec.yaml          # Flutter dependencies & asset declarations
 ```
+## Contributors
+
+This project was developed collaboratively by a team of three members.
+
+- **Hout Channmonyroth (Roth)** – Lead Developer. Handled the majority of the application implementation, integrated team members' code, managed project hosting, and led the development of the Profile and AI Chat features.
+
+- **Kanytha San Kanytha** – Contributed to the development of the Insights page, assisted with Profile and AI Chat functionality, and took a major role in preparing project documentation.
+
+- **Chhenghong Mol** – Contributed to the project development and collaborative design work.
+
+### Collaborative Contributions
+
+All team members participated in:
+- UI/UX design and prototyping using Figma.
+- Project planning and documentation.
+- Collaboration and coordination throughout the development process.
 
 ---
 
